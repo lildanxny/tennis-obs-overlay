@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Tennis Overlay</title>
+<link rel="stylesheet" href="overlay.css">
+</head>
+<body>
+<div class="wrapper">
+  <div class="main-sidebar" id="main-sidebar"></div>
+  <div class="status-bar-container">
+    <div class="status-bar" id="status-bar">
+      <div class="status-shine"></div>
+      <span id="status-text-measure"><span id="status-text"></span></span>
+    </div>
+  </div>
+  <div class="scoreboard" id="scoreboard">
+    <div class="row p1">
+      <div class="flag-box"><img id="p1-flag-img" src="" /></div>
+      <div class="name-box">
+        <span id="p1-name">PLAYER 1</span>
+        <span class="ret-pill" id="p1-ret">RET</span>
+        <span class="seed" id="p1-seed"></span>
+      </div>
+      <div class="server-zone">
+        <div class="server-icon" id="p1-server"></div>
+      </div>
+      <div class="extended-box" id="extended-p1">
+        <span id="p1-s1"></span><span id="p1-s2"></span><span id="p1-s3"></span><span id="p1-s4"></span><span id="p1-s5"></span>
+      </div>
+      <div class="score-box games" id="p1-games">0</div>
+      <div class="score-container-points" id="p1-points-box">
+        <div class="score-box points" id="p1-points">0</div>
+      </div>
+    </div>
+    <div class="row p2">
+      <div class="flag-box"><img id="p2-flag-img" src="" /></div>
+      <div class="name-box">
+        <span id="p2-name">PLAYER 2</span>
+        <span class="ret-pill" id="p2-ret">RET</span>
+        <span class="seed" id="p2-seed"></span>
+      </div>
+      <div class="server-zone">
+        <div class="server-icon" id="p2-server"></div>
+      </div>
+      <div class="extended-box" id="extended-p2">
+        <span id="p2-s1"></span><span id="p2-s2"></span><span id="p2-s3"></span><span id="p2-s4"></span><span id="p2-s5"></span>
+      </div>
+      <div class="score-box games" id="p2-games">0</div>
+      <div class="score-container-points" id="p2-points-box">
+        <div class="score-box points" id="p2-points">0</div>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="overlay.js"></script>
+</body>
+</html>
